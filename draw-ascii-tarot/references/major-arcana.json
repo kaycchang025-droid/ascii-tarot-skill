@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "0",
+      "title_en": "THE FOOL",
+      "ascii_art": "╭──────────────────╮\n│             ·  ↑ │\n│          · → ·   │\n│        ▒          │\n│      ▒  ?         │\n│ ████╱             │\n│ ███╱      ·       │\n│ ██╱               │\n╰──────────────────╯",
+      "proposition": "可能性开始于身体越过最后一处稳定支撑。",
+      "forces": "稳定地面、前移身体、伴随冲动、边缘、未定义场",
+      "aphorism_en": "Every path begins where the map ends.",
+      "aphorism_zh": "路，始于地图之外。"
+    },
+    {
+      "id": "I",
+      "title_en": "THE MAGICIAN",
+      "ascii_art": "╭──────────────────╮\n│    ·  ·  ∞  ·    │\n│          ↓       │\n│       ╲  │  ╱    │\n│          !       │\n│ ─── ◇ ──┼── ○ ─ │\n│     △    │    ∪  │\n│          ∴       │\n╰──────────────────╯",
+      "proposition": "意图把上方未定的可能压缩为下方可操作的现实。",
+      "forces": "上方潜能、中心导体、四方材料、显现平面",
+      "aphorism_en": "Possibility becomes power through action.",
+      "aphorism_zh": "可能，由行动转化为力量。"
+    },
+    {
+      "id": "II",
+      "title_en": "HIGH PRIESTESS",
+      "ascii_art": "╭──────────────────╮\n│ ████        ░░░░ │\n│ █ B █  ≠   W ░  │\n│ ████   ~    ░░░░ │\n│      ▒▒││▒▒      │\n│        ?         │\n│        ↓         │\n│   ═════☾═════    │\n╰──────────────────╯",
+      "proposition": "对立面守卫一道静默，知识只能沿内部轴线下沉。",
+      "forces": "双柱、帷幕、静止容器、隐藏层、月相",
+      "aphorism_en": "Silence reveals what words cannot.",
+      "aphorism_zh": "静默之中，自有答案。"
+    },
+    {
+      "id": "III",
+      "title_en": "THE EMPRESS",
+      "ascii_art": "╭──────────────────╮\n│   ░   ↑   ▒  ░   │\n│    ╲  │  ╱       │\n│ ░ ←  ╭⊕╮  → ▒   │\n│    ╭─╯▓╰─╮       │\n│  ~ │▓▓▓▓▓│ ~     │\n│    ╰─╮▓╭─╯       │\n│   ▒  ↓  ░  ↺     │\n╰──────────────────╯",
+      "proposition": "丰饶是一个中心持续向外生成并容纳差异。",
+      "forces": "孕育核心、柔性边界、四向生长、外围回馈",
+      "aphorism_en": "A seed never asks permission to grow.",
+      "aphorism_zh": "生长，无需许可。"
+    },
+    {
+      "id": "IV",
+      "title_en": "THE EMPEROR",
+      "ascii_art": "╭──────────────────╮\n│      ┌────┐      │\n│   ───┤ ██ ├───   │\n│      │████│      │\n│  ┌───┼─┼──┼───┐  │\n│  │   │████│   │  │\n│  └───┴────┴───┘  │\n│  ██████████████  │\n╰──────────────────╯",
+      "proposition": "秩序从稳定核心向外划定边界，让流动服从结构。",
+      "forces": "核心、四向轴、硬边界、基座、外部场",
+      "aphorism_en": "Order is what gives freedom its shape.",
+      "aphorism_zh": "秩序，赋予自由形状。"
+    },
+    {
+      "id": "V",
+      "title_en": "THE HIEROPHANT",
+      "ascii_art": "╭──────────────────╮\n│        ≡         │\n│    ███ ↓ ███    │\n│    █ ┌──┐ █     │\n│    █ │† │ █     │\n│    █ └──┘ █     │\n│      ╱  ╲        │\n│    ▒      ▒      │\n╰──────────────────╯",
+      "proposition": "传统通过被授权的门，把私人经验转译成共享形式。",
+      "forces": "上位源、双柱、门槛、双接收者、重复法则",
+      "aphorism_en": "A fire shared is a fire that survives.",
+      "aphorism_zh": "薪火相传，方能不熄。"
+    },
+    {
+      "id": "VI",
+      "title_en": "THE LOVERS",
+      "ascii_art": "╭──────────────────╮\n│        ↓         │\n│  ╭──╮      ╭──╮  │\n│  │▒▒│  ↔   │▓▓│  │\n│  ╰─╲╯      ╰╱─╯  │\n│      ╲  ? ╱      │\n│       ╲  ╱       │\n│        ⊕         │\n╰──────────────────╯",
+      "proposition": "吸引只有经过主动选择，才从差异变成共同方向。",
+      "forces": "两个主体、中间场、吸引、选择、共同生成",
+      "aphorism_en": "A shared path begins with shared steps.",
+      "aphorism_zh": "同行，方能同路。"
+    },
+    {
+      "id": "VII",
+      "title_en": "THE CHARIOT",
+      "ascii_art": "╭──────────────────╮\n│        ↑         │\n│        │         │\n│    ╭───┼───╮     │\n│ ← ▓│   █   │▒ →  │\n│    ╰───┼───╯     │\n│      ╱ │ ╲       │\n│     ▓  │  ▒      │\n╰──────────────────╯",
+      "proposition": "两股相反动力被同一意志校准，才产生向前运动。",
+      "forces": "左右动力、中央约束、护壳、推进轴",
+      "aphorism_en": "A thousand horses cannot outrun a missing direction.",
+      "aphorism_zh": "千骑疾驰，不及一念知向。"
+    },
+    {
+      "id": "VIII",
+      "title_en": "STRENGTH",
+      "ascii_art": "╭──────────────────╮\n│       ∞          │\n│    ╭~~~~~~~~╮    │\n│  ╭~╯ ▓▓▓▓ ╰~╮   │\n│  │   ▓████▓  │   │\n│  ╰~╮ ▓▓▓▓ ╭~╯   │\n│    ╰~~~~~~╯     │\n│        ⇌         │\n╰──────────────────╯",
+      "proposition": "力量通过环抱与调节被转化，而不是通过压制被消灭。",
+      "forces": "高密度内核、柔性外环、接触点、持续回路",
+      "aphorism_en": "The wild answers to the hand that does not fear.",
+      "aphorism_zh": "野性，只回应不惧的手。"
+    },
+    {
+      "id": "IX",
+      "title_en": "THE HERMIT",
+      "ascii_art": "╭──────────────────╮\n│ ████████████████ │\n│ ████▒▒▒▒▒▒██████ │\n│ ███▒      ▒█████ │\n│ ███▒  ▒✦  ▒█████ │\n│ ███▒  ▒│  ▒█████ │\n│ ████▒▒▒▒▒▒██████ │\n│ ████████████████ │\n╰──────────────────╯",
+      "proposition": "退出共享场后，感知被压缩到一束微光便足以指路。",
+      "forces": "包围暗场、窄内腔、独行者、灯孔",
+      "aphorism_en": "A single light is enough for the next step.",
+      "aphorism_zh": "一盏微光足以照明前路。"
+    },
+    {
+      "id": "X",
+      "title_en": "WHEEL OF FORTUNE",
+      "ascii_art": "╭──────────────────╮\n│       ▓▓▓        │\n│    ▓ ╭───╮ ▒     │\n│  ▓  ╱  ⊙  ╲ ░   │\n│  █ │   ↻   │ ·   │\n│  ▓  ╲     ╱  ░   │\n│    ▒ ╰───╯       │\n│       ·  →       │\n╰──────────────────╯",
+      "proposition": "变化是同一机制让形态经历出现、顶点、衰退与返回。",
+      "forces": "稳定轴心、上升相、顶点、下降相、消散回返",
+      "aphorism_en": "What rises will fall. What falls will rise.",
+      "aphorism_zh": "四时有序，盛衰有时。"
+    },
+    {
+      "id": "XI",
+      "title_en": "JUSTICE",
+      "ascii_art": "╭──────────────────╮\n│        │         │\n│   ▓▓───┼────▒    │\n│   ▓    │    ▒▒   │\n│        ⇌         │\n│        │         │\n│        ↓         │\n│   ─────≡─────    │\n╰──────────────────╯",
+      "proposition": "判断把不对称重量带回可说明、但未必舒适的平衡。",
+      "forces": "左右证据、中央尺度、垂直裁决、结果线",
+      "aphorism_en": "Balance belongs to what is rightly weighed.",
+      "aphorism_zh": "轻重既明，平衡自现。"
+    },
+    {
+      "id": "XII",
+      "title_en": "THE HANGED MAN",
+      "ascii_art": "╭──────────────────╮\n│ █████┬█████      │\n│      │           │\n│    ╲ │ ╱         │\n│      ▒           │\n│     ╭○╮          │\n│      ↓           │\n│        ·  ·      │\n╰──────────────────╯",
+      "proposition": "主动悬置日常方向，使被忽略的关系在倒置中显现。",
+      "forces": "上方固定点、倒悬身体、反向光环、开放下场",
+      "aphorism_en": "The greatest gain often arrives disguised as loss.",
+      "aphorism_zh": "倒悬之时，旧事另有一面。"
+    },
+    {
+      "id": "XIII",
+      "title_en": "DEATH",
+      "ascii_art": "╭──────────────────╮\n│ ███████          │\n│ █████╲           │\n│ ████  × ▓        │\n│ ██  ▒  ░  ·      │\n│ ▒  ░             │\n│             ↑    │\n│            ·│·   │\n╰──────────────────╯",
+      "proposition": "旧形态必须完全失去连续性，新秩序才获得生长空间。",
+      "forces": "旧质量、切断线、碎化区、空场、新芽",
+      "aphorism_en": "What has fulfilled its purpose must give way.",
+      "aphorism_zh": "完成使命之后，让位于新生。"
+    },
+    {
+      "id": "XIV",
+      "title_en": "TEMPERANCE",
+      "ascii_art": "╭──────────────────╮\n│  ╭──╮      ╭──╮  │\n│  │██│ ╲  ╱ │░░│  │\n│  │▓▓│  ⇌   │▒▒│  │\n│  ╰──╯ ╱~╲  ╰──╯  │\n│       ╲⊕╱        │\n│        ↺         │\n│                  │\n╰──────────────────╯",
+      "proposition": "两个相异状态通过反复交换，形成第三种稳定而流动的比例。",
+      "forces": "左右容器、双向流、中央混合区、回路",
+      "aphorism_en": "Nothing holds by force; everything holds by measure.",
+      "aphorism_zh": "万物得度方能长久。"
+    },
+    {
+      "id": "XV",
+      "title_en": "THE DEVIL",
+      "ascii_art": "╭──────────────────╮\n│        █         │\n│      ╭─⊗─╮       │\n│      ↓   ↓       │\n│    ▓       ▒     │\n│    ╰─╲   ╱─╯     │\n│       ╲∞╱        │\n│        ·         │\n╰──────────────────╯",
+      "proposition": "欲望形成回路后，参与者会把可松开的关系误认为不可逃脱。",
+      "forces": "上位吸引源、双主体、链路、封闭回路",
+      "aphorism_en": "Every chain is held from both ends.",
+      "aphorism_zh": "心有所缚，身必有所困。"
+    },
+    {
+      "id": "XVI",
+      "title_en": "THE TOWER",
+      "ascii_art": "╭──────────────────╮\n│             ╲ !  │\n│       ██████╳    │\n│       ███╱██     │\n│       ▓▓╱▓▒      │\n│      ▒ ╱ ░ ↓     │\n│    ░  ╱  ·       │\n│        ∴         │\n╰──────────────────╯",
+      "proposition": "外部真实击穿人为秩序，封闭结构沿裂缝失去密度。",
+      "forces": "刚性塔体、外部冲击、主裂缝、坠落、开放",
+      "aphorism_en": "What cannot stand will always fall.",
+      "aphorism_zh": "无法成立之物，终将坍塌。"
+    },
+    {
+      "id": "XVII",
+      "title_en": "THE STAR",
+      "ascii_art": "╭──────────────────╮\n│   ·    ✦    ·    │\n│        ↓         │\n│       ╭░╮        │\n│      ╱ ▒ ╲       │\n│   ~←   │   →~    │\n│  · ·   ↓  · ·   │\n│ ───────~──────── │\n╰──────────────────╯",
+      "proposition": "清空防御后，一个微弱中心可以重新与广阔世界交换。",
+      "forces": "上方星源、裸露中心、两股流、开放地平",
+      "aphorism_en": "Hope enters wherever the heart is open.",
+      "aphorism_zh": "希望，生于未竟之处。"
+    },
+    {
+      "id": "XVIII",
+      "title_en": "THE MOON",
+      "ascii_art": "╭──────────────────╮\n│        ☾         │\n│  ███   ~   ░░░  │\n│  █ █  ╱ ╲  ░ ░  │\n│       ╲ ?╱       │\n│        ╲╱        │\n│ ~~~~~~~↕~~~~~~~~ │\n│ ▒░▒░▒░▒░▒░▒░▒░  │\n╰──────────────────╯",
+      "proposition": "不确定性让路径在重复、投射与深层回声之间失去单一解释。",
+      "forces": "双塔、曲折路径、月场、深水、回声",
+      "aphorism_en": "Mist hides the road, never the mountain.",
+      "aphorism_zh": "路隐于雾，心知所往。"
+    },
+    {
+      "id": "XIX",
+      "title_en": "THE SUN",
+      "ascii_art": "╭──────────────────╮\n│  ↖  ↑  ↑  ↑  ↗  │\n│    ╲ │ ☉ │ ╱     │\n│ ←───╲│   │╱───→  │\n│    ╱ │ ! │ ╲     │\n│  ↙   ↓   ↓   ↘  │\n│   ░ ↑ ▒ ↑ ░     │\n│ ──────────────── │\n╰──────────────────╯",
+      "proposition": "清晰从无遮蔽中心向全场扩散，使差异同时可见。",
+      "forces": "太阳核心、全向射线、开放场、生命回应",
+      "aphorism_en": "Light reveals what was already there.",
+      "aphorism_zh": "你不再寻找光，因为光一直在。"
+    },
+    {
+      "id": "XX",
+      "title_en": "JUDGEMENT",
+      "ascii_art": "╭──────────────────╮\n│        !         │\n│     ↓  ↓  ↓     │\n│   ╭─┐ ╭─┐ ╭─┐   │\n│   │▒│ │▓│ │░│   │\n│   ╰┬╯ ╰┬╯ ╰┬╯   │\n│    ↑   ↑   ↑    │\n│  ══╧═══╧═══╧══  │\n╰──────────────────╯",
+      "proposition": "来自上方的召唤穿透旧边界，使多个封闭主体同时上升。",
+      "forces": "上方信号、垂直召唤、下方容器、群体上升",
+      "aphorism_en": "A call heard cannot be unheard.",
+      "aphorism_zh": "召唤既闻，旧日已远。"
+    },
+    {
+      "id": "XXI",
+      "title_en": "THE WORLD",
+      "ascii_art": "╭──────────────────╮\n│  ◆     ↑      ◆  │\n│    ╭~~~~~~~~╮    │\n│  ←~   ╭⊕╮   ~→   │\n│  ◆~   │││   ~◆   │\n│    ╰~~~∞~~~~╯    │\n│       ↓          │\n│       ↺          │\n╰──────────────────╯",
+      "proposition": "完成不是静止终点，而是所有差异在完整边界中继续流动。",
+      "forces": "中心身体、椭圆边界、四方节点、循环流",
+      "aphorism_en": "Every circle is also a doorway.",
+      "aphorism_zh": "圆满，不过是另一种开始。"
+    }
+  ]
+}

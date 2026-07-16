@@ -1,0 +1,4 @@
+interface:
+  display_name: "ASCII Tarot Draw"
+  short_description: "Ask a question, draw one card, and receive a brief insight."
+  default_prompt: "Use $draw-ascii-tarot to explore whether I should accept a job opportunity."
