@@ -1,8 +1,8 @@
 # ASCII Tarot Skill
 
-A one-card ASCII tarot skill for Codex and Claude Code.
+A terminal ASCII tarot skill for Codex and Claude Code.
 
-The skill asks for a question or broad direction, draws one of 22 Major Arcana cards with system randomness, renders the fixed ASCII card and bilingual aphorism, then gives a short insight grounded in that card's composition.
+The skill uses the project's 22 Major Arcana Semantic Quilts deck. It can draw one card for a quick reflection, or guide an eligible three-card situation, relationship, or decision reading. Each draw uses system randomness, renders the fixed ASCII cards and bilingual aphorisms, then gives a brief, structured reading.
 
 ## Install
 
@@ -14,13 +14,15 @@ For Claude Code, place it in the project's `.claude/skills/` directory, then sta
 
 ## Use
 
-Ask the agent to draw a tarot card, or invoke:
+Ask the agent a tarot question, or invoke:
 
 ```text
-Use $draw-ascii-tarot to explore a question about work, relationships, life, or personal growth.
+Use $draw-ascii-tarot to explore whether I should stay in my current job or accept a new offer.
 ```
 
-The card selection is performed by the bundled Node.js script with `crypto.randomInt`. The model does not choose the card.
+The skill keeps one-card draws for daily or broad questions. For a concrete situation, a relationship with one specific person, or two defined options, it can recommend a three-card spread and waits for confirmation before drawing.
+
+Card selection is performed by the bundled Node.js script with `crypto.randomInt`. Three-card draws are without replacement. The model never selects, reorders, or redraws cards.
 
 ## Update
 
