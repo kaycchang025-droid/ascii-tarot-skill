@@ -8,23 +8,19 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const deckPath = path.resolve(here, "../references/major-arcana.json");
 const args = process.argv.slice(2);
 const wantsJson = args.includes("--json");
-const spreadIndex = args.indexOf("--spread");
-const spread = spreadIndex === -1 ? null : args[spreadIndex + 1];
-const drawCounts = {
-  single: 1,
-  situation: 3,
-  relationship: 3,
-  decision: 3,
-};
+const countIndex = args.indexOf("--count");
+const count = countIndex === -1 ? Number.NaN : Number(args[countIndex + 1]);
 
 if (
   !wantsJson ||
   args.length !== 3 ||
-  spreadIndex === -1 ||
-  !Object.hasOwn(drawCounts, spread)
+  countIndex === -1 ||
+  !Number.isInteger(count) ||
+  count < 1 ||
+  count > 3
 ) {
   console.error(
-    "Usage: node draw-card.mjs --spread <single|situation|relationship|decision> --json",
+    "Usage: node draw-card.mjs --count <1|2|3> --json",
   );
   process.exit(1);
 }
@@ -37,9 +33,9 @@ if (!Array.isArray(deck.cards) || deck.cards.length !== 22) {
 const remaining = [...deck.cards];
 const cards = [];
 
-for (let index = 0; index < drawCounts[spread]; index += 1) {
+for (let index = 0; index < count; index += 1) {
   const cardIndex = randomInt(remaining.length);
   cards.push(remaining.splice(cardIndex, 1)[0]);
 }
 
-process.stdout.write(`${JSON.stringify({ spread, cards })}\n`);
+process.stdout.write(`${JSON.stringify({ count, cards })}\n`);

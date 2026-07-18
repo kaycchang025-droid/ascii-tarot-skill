@@ -1,4 +1,4 @@
 interface:
   display_name: "ASCII Tarot Draw"
-  short_description: "Draw one card or a focused three-card spread."
-  default_prompt: "Use $draw-ascii-tarot to explore whether I should stay in my current job or accept a new offer."
+  short_description: "Draw one to three ASCII tarot cards."
+  default_prompt: "Use $draw-ascii-tarot to draw one card for today."
